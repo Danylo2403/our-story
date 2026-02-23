@@ -6,9 +6,15 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
+  "homepage": "https://danylo2403.github.io/our-story",
+  "base": "/our-story/",
   "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.4",
+    "gh-pages": "^6.3.0",
     "vite": "^7.3.1"
   },
   "dependencies": {
